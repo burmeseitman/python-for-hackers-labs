@@ -9,9 +9,11 @@ This repository is a software engineer's learning-and-building journey. It is no
 ```text
 python-for-hackers-labs/
 ├── episodes/
-│   ├── ep-01-intro-local-log-analyzer/  # available now
-│   └── ep-01-python-setup-data-basics/  # prepared for the next episode
-└── docs/                                # shared course guidance
+│   ├── ep-01-intro-local-log-analyzer  		# available now
+│   ├── ep-02-build-your-own-cybersecurity-lab  # prepared for guide
+│   └── ep-03-python-fundamentals  				# available now
+│   
+└── docs/                                		# shared course guidance
 ```
 
 ## Start here
