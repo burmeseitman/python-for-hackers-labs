@@ -6,16 +6,15 @@ This repository is a software engineer's learning-and-building journey. It is no
 
 ## Course structure
 
-```text
-python-for-hackers-labs/
-├── episodes/
-│   ├── ep-01-intro-local-log-analyzer  		    # available now
-│   ├── ep-02-build-your-own-cybersecurity-lab  # prepared for guide
-│   ├── ep-03-python-fundamentals  				      # available now
-│	  └── ep-04-python-meets-networks				      # available now
-│   
-└── docs/                                		    # shared course guidance
-```
+| Path                                                   | Status                       |
+| :----------------------------------------------------- | :--------------------------- |
+| `python-for-hackers-labs/`                           |                              |
+| `├── episodes/`                                   |                              |
+| `│   ├── ep-01-intro-local-log-analyzer`         | `# available now`          |
+| `│   ├── ep-02-build-your-own-cybersecurity-lab` | `# prepared for guide`     |
+| `│   ├── ep-03-python-fundamentals`              | `# available now`          |
+| `│   └── ep-04-python-meets-networks`            | `# available now`          |
+| `└── docs/`                                       | `# shared course guidance` |
 
 ## Start here
 
